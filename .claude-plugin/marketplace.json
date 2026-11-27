@@ -1,0 +1,15 @@
+{
+  "name": "videxu",
+  "owner": {
+    "name": "Strejaru Mihai PFA",
+    "email": "support@videxu.com"
+  },
+  "plugins": [
+    {
+      "name": "videxu",
+      "source": "./",
+      "description": "Videxu turns your website or your ideas into short, on-brand, viral explainer videos with voiceover and captions for Reels, TikTok, Shorts and ads, made for you and ready to post."
+    }
+  ],
+  "description": "Videxu for AI agents: the Videxu MCP server plus a skill that teaches agents to order, make, track and download explainer videos."
+}

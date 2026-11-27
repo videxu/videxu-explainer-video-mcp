@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "videxu": {
+      "type": "http",
+      "url": "https://api.videxu.com/mcp"
+    }
+  }
+}

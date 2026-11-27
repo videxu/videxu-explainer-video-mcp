@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "videxu",
+  "version": "1.0.0",
+  "description": "Videxu turns your website or your ideas into short, on-brand, viral explainer videos with voiceover and captions for Reels, TikTok, Shorts and ads, made for you and ready to post.",
+  "author": {
+    "name": "Strejaru Mihai PFA",
+    "email": "support@videxu.com",
+    "url": "https://videxu.com/"
+  },
+  "homepage": "https://videxu.com/",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "explainer-video",
+    "marketing",
+    "reels",
+    "tiktok",
+    "shorts",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Videxu",
+        "shortDescription": "Explainer videos from websites",
+        "developerName": "Strejaru Mihai PFA",
+        "category": "Productivity",
+        "websiteURL": "https://videxu.com/",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

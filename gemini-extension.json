@@ -1,0 +1,10 @@
+{
+  "name": "videxu",
+  "version": "1.0.0",
+  "description": "Videxu turns your website or your ideas into short, on-brand, viral explainer videos with voiceover and captions for Reels, TikTok, Shorts and ads, made for you and ready to post.",
+  "mcpServers": {
+    "videxu": {
+      "httpUrl": "https://api.videxu.com/mcp"
+    }
+  }
+}
